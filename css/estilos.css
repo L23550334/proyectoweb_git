@@ -1,0 +1,12 @@
+h2 {
+    border:  2px solid #a8a8f9;
+    background-color: #e2e2ff;
+    padding: 10px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+li{
+    color:aliceblue;
+    background-color: thistle;
+}
