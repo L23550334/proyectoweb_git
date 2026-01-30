@@ -10,3 +10,15 @@ li{
     color:aliceblue;
     background-color: thistle;
 }
+
+table{
+    border : 3px dotted black;
+}
+
+th{
+    background-color: #a8a8f9;
+    font-size: 30px;
+}
+td{
+    background-color: aliceblue;
+}
